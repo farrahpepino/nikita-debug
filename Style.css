@@ -1,0 +1,43 @@
+html {
+    height: 100%;
+    width: 100%;
+  }
+  
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: #b1c8db;
+}
+  
+  
+h1, h2, h4{
+    text-align: center;
+}
+  
+.h4-h1_magin{
+    margin-top: -12px;
+}
+  
+li{
+    padding-top: 5px;
+}
+  
+a{
+    margin-left: 10px;
+}
+  
+  
+.bold_center{
+    font-weight: bold;
+    text-align: center;
+    font-size: large;
+}
+
+.flex{
+    display: flex;
+    justify-content: space-between;
+}
+
+img{
+    width: 30%;
+    height: auto;
+}
